@@ -1,0 +1,40 @@
+{
+ "id": "/",
+ "name": "GW DARK ROAD | GW Abir YT",
+ "short_name": "GW DARK ROAD",
+ "description": "ভুতুড়ে রাতের গাড়ি-দৌড়ের গেম (অন্ধকার পথ)। ১০০ লেভেল, ৩টা ম্যাপ, ১০টা গাড়ি।",
+ "lang": "bn",
+ "start_url": "/",
+ "scope": "/",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
+ "background_color": "#07040a",
+ "theme_color": "#07040a",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
